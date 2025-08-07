@@ -1,0 +1,10 @@
+transformers
+datasets
+sentencepiece
+scikit-learn
+seaborn
+matplotlib
+sacrebleu
+bert_score
+pandas
+numpy
